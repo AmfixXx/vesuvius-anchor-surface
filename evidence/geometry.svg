@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="432" viewBox="0 0 980 432" role="img">
+<title>Median normal error in micrometres, cubic interpolation and CT refinement</title>
+<rect width="980" height="432" fill="#faf9f5"/>
+<g font-family="Segoe UI,DejaVu Sans,sans-serif" fill="#17323a">
+<text x="32" y="43" text-anchor="start" font-weight="700" font-size="26" fill="#17323a">Surface error at withheld positions</text>
+<text x="32" y="73" text-anchor="start" font-weight="400" font-size="16" fill="#17323a">Median of window medians in µm. Lower is better.</text>
+<rect x="510" y="29" width="20" height="13" fill="#8494a2"/>
+<text x="539" y="41" text-anchor="start" font-weight="700" font-size="15" fill="#17323a">Cubic spline</text>
+<rect x="695" y="29" width="20" height="13" fill="#006c66"/>
+<text x="724" y="41" text-anchor="start" font-weight="700" font-size="15" fill="#17323a">CT refinement</text>
+<line x1="196" y1="111" x2="196" y2="376" stroke="#dadfdc"/>
+<text x="196" y="103" text-anchor="middle" font-weight="400" font-size="13" fill="#17323a">0</text>
+<line x1="326" y1="111" x2="326" y2="376" stroke="#dadfdc"/>
+<text x="326" y="103" text-anchor="middle" font-weight="400" font-size="13" fill="#17323a">5</text>
+<line x1="456" y1="111" x2="456" y2="376" stroke="#dadfdc"/>
+<text x="456" y="103" text-anchor="middle" font-weight="400" font-size="13" fill="#17323a">10</text>
+<line x1="586" y1="111" x2="586" y2="376" stroke="#dadfdc"/>
+<text x="586" y="103" text-anchor="middle" font-weight="400" font-size="13" fill="#17323a">15</text>
+<line x1="716" y1="111" x2="716" y2="376" stroke="#dadfdc"/>
+<text x="716" y="103" text-anchor="middle" font-weight="400" font-size="13" fill="#17323a">20</text>
+<text x="842" y="103" text-anchor="middle" font-weight="700" font-size="13" fill="#17323a">Reduction</text>
+<text x="32" y="136" text-anchor="start" font-weight="700" font-size="17" fill="#17323a">Frag2</text>
+<text x="32" y="157" text-anchor="start" font-weight="400" font-size="13" fill="#435965">209 windows</text>
+<rect x="196" y="123" width="259.320" height="15" rx="2" fill="#8494a2"/>
+<text x="464.31978732585907" y="136" text-anchor="start" font-weight="700" font-size="14" fill="#455661">9.97</text>
+<rect x="196" y="144" width="145.673" height="15" rx="2" fill="#006c66"/>
+<text x="350.67260531663896" y="157" text-anchor="start" font-weight="700" font-size="14" fill="#006c66">5.60</text>
+<text x="842" y="146" text-anchor="middle" font-weight="700" font-size="23" fill="#006c66">43.8%</text>
+<text x="32" y="202" text-anchor="start" font-weight="700" font-size="17" fill="#17323a">Frag5</text>
+<text x="32" y="223" text-anchor="start" font-weight="400" font-size="13" fill="#435965">36 windows</text>
+<rect x="196" y="189" width="503.497" height="15" rx="2" fill="#8494a2"/>
+<text x="708.4970055437088" y="202" text-anchor="start" font-weight="700" font-size="14" fill="#455661">19.37</text>
+<rect x="196" y="210" width="306.633" height="15" rx="2" fill="#006c66"/>
+<text x="511.6332488834858" y="223" text-anchor="start" font-weight="700" font-size="14" fill="#006c66">11.79</text>
+<text x="842" y="212" text-anchor="middle" font-weight="700" font-size="23" fill="#006c66">39.1%</text>
+<text x="32" y="268" text-anchor="start" font-weight="700" font-size="17" fill="#17323a">PHerc. 211</text>
+<text x="32" y="289" text-anchor="start" font-weight="400" font-size="13" fill="#435965">116 windows</text>
+<rect x="196" y="255" width="300.779" height="15" rx="2" fill="#8494a2"/>
+<text x="505.77943784737585" y="268" text-anchor="start" font-weight="700" font-size="14" fill="#455661">11.57</text>
+<rect x="196" y="276" width="192.227" height="15" rx="2" fill="#006c66"/>
+<text x="397.2272373058796" y="289" text-anchor="start" font-weight="700" font-size="14" fill="#006c66">7.39</text>
+<text x="842" y="278" text-anchor="middle" font-weight="700" font-size="23" fill="#006c66">36.1%</text>
+<text x="32" y="334" text-anchor="start" font-weight="700" font-size="17" fill="#17323a">PHerc. 846B</text>
+<text x="32" y="355" text-anchor="start" font-weight="400" font-size="13" fill="#435965">122 windows</text>
+<rect x="196" y="321" width="246.784" height="15" rx="2" fill="#8494a2"/>
+<text x="451.78377209854125" y="334" text-anchor="start" font-weight="700" font-size="14" fill="#455661">9.49</text>
+<rect x="196" y="342" width="174.930" height="15" rx="2" fill="#006c66"/>
+<text x="379.93008996582034" y="355" text-anchor="start" font-weight="700" font-size="14" fill="#006c66">6.73</text>
+<text x="842" y="344" text-anchor="middle" font-weight="700" font-size="23" fill="#006c66">29.1%</text>
+<text x="32" y="407" text-anchor="start" font-weight="400" font-size="15" fill="#465b65">Reference meshes may contain errors. Text readability requires a separate test.</text>
+</g></svg>

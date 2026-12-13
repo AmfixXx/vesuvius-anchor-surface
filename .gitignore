@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.ruff_cache/
+inputs/
+outputs/
+*.npy
+*.npz
+*.zarr/
+*.tif
+*.ppm
